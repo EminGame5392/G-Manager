@@ -1,0 +1,28 @@
+# gortex | https://g-world.fun
+home-limit: 5
+tpa-seconds: 60
+teleport-timeout-seconds: 10
+moderation:
+  enabled: false
+messages:
+  player-only: 'Команда доступна игроку.'
+  home-limit: 'Достигнут лимит домашних точек.'
+  saved: 'Изменения сохранены.'
+  save-failed: 'Не удалось записать изменения.'
+  busy: 'Хранилище занято или недоступно.'
+  missing-position: 'Точка назначения недоступна.'
+  already-moving: 'Телепортация уже выполняется.'
+  moved: 'Телепортация выполнена.'
+  move-failed: 'Телепортация не выполнена.'
+  request-unavailable: 'Запрос недоступен.'
+  request-sent: 'Запрос отправлен.'
+  request-received: '{player} просит телепортацию. /tpaccept или /tpdeny'
+  request-missing: 'Активного запроса нет.'
+  request-denied: 'Запрос отклонён.'
+  muted: 'Вам запрещено писать в чат.'
+  missing-player: 'Игрок не найден.'
+  private-message: '[{from} → {to}] {message}'
+  restored: 'Состояние игрока восстановлено.'
+  moderation-disabled: 'Модерация G-Manager отключена.'
+  kicked: 'Вы отключены оператором.'
+  banned: 'Вход заблокирован оператором.'

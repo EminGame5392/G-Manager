@@ -1,0 +1,95 @@
+# gortex | https://g-world.fun
+name: G-Manager
+version: '${version}'
+main: xyz.gortex.gmcplugins.manager.paper.ManagerPlugin
+api-version: '1.16'
+author: gortex
+depend: [G-Core]
+commands:
+  spawn:
+    usage: '/spawn'
+    permission: gmanager.spawn
+  setspawn:
+    usage: '/setspawn'
+    permission: gmanager.setspawn
+  home:
+    usage: '/home [имя]'
+    permission: gmanager.home
+  sethome:
+    usage: '/sethome [имя]'
+    permission: gmanager.home
+  delhome:
+    usage: '/delhome [имя]'
+    permission: gmanager.home
+  warp:
+    usage: '/warp <имя>'
+    permission: gmanager.warp
+  setwarp:
+    usage: '/setwarp <имя>'
+    permission: gmanager.setwarp
+  delwarp:
+    usage: '/delwarp <имя>'
+    permission: gmanager.setwarp
+  back:
+    usage: '/back'
+    permission: gmanager.back
+  tpa:
+    usage: '/tpa <игрок>'
+    permission: gmanager.tpa
+  tpaccept:
+    usage: '/tpaccept'
+    permission: gmanager.tpa
+  tpdeny:
+    usage: '/tpdeny'
+    permission: gmanager.tpa
+  msg:
+    usage: '/msg <игрок> <сообщение>'
+    permission: gmanager.msg
+  heal:
+    usage: '/heal [игрок]'
+    permission: gmanager.heal
+  feed:
+    usage: '/feed [игрок]'
+    permission: gmanager.feed
+  gkick:
+    usage: '/gkick <ник>'
+    permission: gmanager.kick
+  gban:
+    usage: '/gban <ник>'
+    permission: gmanager.ban
+  gunban:
+    usage: '/gunban <UUID>'
+    permission: gmanager.ban
+  gmute:
+    usage: '/gmute <ник>'
+    permission: gmanager.mute
+  gunmute:
+    usage: '/gunmute <UUID>'
+    permission: gmanager.mute
+permissions:
+  gmanager.spawn:
+    default: true
+  gmanager.setspawn:
+    default: op
+  gmanager.home:
+    default: true
+  gmanager.warp:
+    default: true
+  gmanager.setwarp:
+    default: op
+  gmanager.back:
+    default: true
+  gmanager.tpa:
+    default: true
+  gmanager.msg:
+    default: true
+  gmanager.heal:
+    default: op
+  gmanager.feed:
+    default: op
+  gmanager.kick:
+    default: op
+  gmanager.ban:
+    default: op
+  gmanager.mute:
+    default: op
